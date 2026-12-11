@@ -1,0 +1,9 @@
+[project]
+name = "cpnotes"
+version = "0.1.0"
+description = "Simple PIN-protected Firebase notes app"
+requires-python = ">=3.10"
+dependencies = [
+    "flet",
+    "requests",
+]
